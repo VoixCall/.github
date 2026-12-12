@@ -13,7 +13,12 @@
 
 ---
 
-VoixCall lets you call any phone number in 160+ countries straight from the browser using WebRTC, with pay-as-you-go per-minute pricing. This org hosts the open datasets and tools we build along the way.
+VoixCall lets you call any phone number in 200+ countries straight from the browser using WebRTC, with pay-as-you-go per-minute pricing. This org hosts the open datasets and tools we build along the way.
+
+### For developers & AI agents
+
+- **[voixcall-mcp](https://github.com/VoixCall/voixcall-mcp)** — hosted MCP server: give your AI agent its own phone number and let it call landlines and mobiles in 200+ countries, with transcripts and handoff to a human
+- **[voixcall-typescript](https://github.com/VoixCall/voixcall-typescript)** — official TypeScript SDK for the VoixCall API (`@voixcall/sdk`)
 
 ### Open data & tools
 
